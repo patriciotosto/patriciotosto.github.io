@@ -1,0 +1,46 @@
+body{
+    background-color: rgb(1, 21, 38);
+}
+
+
+h1{
+     color: rgb(244, 246, 248);
+    font-family: "Bona Nova SC", serif;
+  font-weight: 400;
+  font-style: normal;
+    text-align: center;
+    text-decoration: underline
+    
+}
+
+h2{
+ color: rgb(244, 246, 248);
+  font-family: "Bona Nova SC", serif;
+  font-weight: 400;
+  font-style: normal;
+  text-align: center;
+  text-decoration: solid;
+
+}
+
+p{
+  color: rgb(244, 246, 248);
+  font-family: "Prata", serif;
+  font-weight: 400;
+  font-style: normal;
+  text-decoration: dotted;
+  padding: 20px;
+  }
+   
+  .accordion-body{
+   background-color: rgb(56, 208, 242);
+  }
+
+  .accordion-button{
+background-color:white;
+
+  }
+
+    img{
+      text-decoration: underline;
+    }
